@@ -16,3 +16,4 @@ git clone git@github.com:Mint-System/Odoo-Apps-Contract.git ./addons/contract
 | --- | --- |
 | [agreement_crm](agreement_crm) |         Create agreements from leads. |
 | [agreement_puzzle](agreement_puzzle) |         Additional fields on agreement for Puzzle. |
+| [subscription_oca_section](subscription_oca_section) |         Add notes and section to subscription line table. |
